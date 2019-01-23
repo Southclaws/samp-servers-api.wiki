@@ -29,7 +29,7 @@ public MasterlistUpdate() {
         HTTP_METHOD_POST,
         "",
         JsonObject(
-            "core": JsonObject(
+            "core", JsonObject(
                 "ip", JsonString("123.45.67.89:7777"), // replace 123.45.67.89 with your IP
                 "hn", JsonString("HOSTNAME GOES HERE"),
                 "pc", JsonInt(playerCount),
