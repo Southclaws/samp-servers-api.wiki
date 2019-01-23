@@ -23,7 +23,7 @@ public MasterlistUpdate() {
         }
     }
 
-    native Request:RequestJSON(
+    RequestJSON(
         MasterlistClient,
         "/v2/server/123.45.67.89:7777", // replace 123.45.67.89 with your IP
         HTTP_METHOD_POST,
