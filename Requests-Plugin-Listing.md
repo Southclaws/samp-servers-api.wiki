@@ -38,7 +38,7 @@ public MasterlistUpdate() {
                 "la", JsonString("LANGUAGE GOES HERE"),
                 "pa", JsonBool(false)
             ),
-            "ru": JsonObject(
+            "ru", JsonObject(
                 "weburl", JsonString("samp-lsgw.com"),
                 "discord", JsonString("https://discord.gg/hURGKHJ"),
                 "teamspeak", JsonString("ts.example.com")
